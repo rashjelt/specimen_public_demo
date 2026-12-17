@@ -26,6 +26,18 @@ import Testing
     #expect(got == want, "\(name) changed:\n\(got)\n--- recorded ---\n\(want)")
   }
 
+  /// The failure of 2026-12-17: a seed at 12:00:04.999 and its save at
+  /// 12:00:05.001 are one moment (the old 10 s windows split them at :05);
+  /// times 10 s apart are still two.
+  @Test func timesAcrossAWindowEdgeShareARank() throws {
+    let ms = { (s: String) in try #require(Normalizer.bucket(s)) }
+    let seed = try ms("2026-12-17T12:00:04.999Z")
+    let save = try ms("2026-12-17T12:00:05.001Z")
+    let later = try ms("2026-12-17T12:00:15.001Z")
+    #expect(save - seed == 2)
+    #expect(Normalizer.ranks([seed, save, later]) == [seed: 1, save: 1, later: 2])
+  }
+
   /// Runs last (by name): writes the recording when asked to.
   @Test func zzWriteRecording() throws {
     guard PhoneWrites.recording, let path = ProcessInfo.processInfo.environment["PHONE_WRITES_WRITE"] else { return }
@@ -78,7 +90,7 @@ enum PhoneWrites {
         for (_, v) in row { n.collect(v, times: &times, days: &days) }
       }
     }
-    n.timeRank = Dictionary(uniqueKeysWithValues: times.sorted().enumerated().map { ($1, $0 + 1) })
+    n.timeRank = Normalizer.ranks(times)
     n.dayRank = Dictionary(uniqueKeysWithValues: days.sorted().enumerated().map { ($1, $0 + 1) })
     let lines = touched.map { ref -> String in
       let show = { (row: [String: DatabaseValue]?) -> String in
@@ -96,7 +108,7 @@ enum PhoneWrites {
 
 /// Ids by their case names, other uuids as <uuid>, times and days by rank
 /// (the cases run on the real clock, so only order and equality are stable;
-/// times within 10 s count as one, the save's own moments).
+/// times a few seconds apart count as one, the save's own moments).
 struct Normalizer {
   var names: [String: String]
   var timeRank: [Int: Int] = [:]
@@ -107,9 +119,32 @@ struct Normalizer {
   /// A photo file's name: its time and a random part.
   nonisolated(unsafe) static let photoName = try! Regex("[0-9]{8}T[0-9]{6}Z-[a-z0-9]+")
 
+  /// A time's milliseconds, nil for any other text.
   static func bucket(_ s: String) -> Int? {
     guard s.count > 10, s.contains("T") || s.contains(" "), s.first?.isNumber == true, let d = Timestamp.parse(s) else { return nil }
-    return Int((d.timeIntervalSince1970 / 10).rounded())
+    return Int((d.timeIntervalSince1970 * 1000).rounded())
+  }
+
+  /// Times closer than this to the one before them are one moment. A seed
+  /// and its save are milliseconds apart and the cases' own offsets are a
+  /// minute or more, so nothing sits near it (but a case using today's
+  /// 04:00, run in the 5 s after 04:00; the old windows had that too).
+  static let sameMomentMs = 5_000
+
+  /// Each time's rank, times of one moment sharing it. Grouped by the gap
+  /// to the time before, not by fixed 10 s windows: a seed and a save on
+  /// either side of a window's edge got two ranks, and the case failed
+  /// about once in thousands of runs (2026-12-17).
+  static func ranks(_ times: Set<Int>) -> [Int: Int] {
+    var out: [Int: Int] = [:]
+    var rank = 0
+    var last: Int?
+    for t in times.sorted() {
+      if last.map({ t - $0 >= sameMomentMs }) ?? true { rank += 1 }
+      out[t] = rank
+      last = t
+    }
+    return out
   }
 
   func collect(_ v: DatabaseValue, times: inout Set<Int>, days: inout Set<String>) {
