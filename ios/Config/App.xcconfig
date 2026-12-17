@@ -1,0 +1,10 @@
+// Build settings for the Health app target. Machine- and person-specific
+// values (Supabase URL and key, signing team) come from Secrets.xcconfig,
+// which is gitignored: copy Secrets.example.xcconfig and fill it in.
+// The contact in the Open Food Facts User-Agent (barcode); empty, the app
+// says "personal app, one user". Secrets.xcconfig may set OFF_CONTACT.
+OFF_CONTACT =
+#include? "Secrets.xcconfig"
+
+PRODUCT_BUNDLE_IDENTIFIER = $(HEALTH_BUNDLE_ID)
+HEALTH_BUNDLE_ID = fi.rashjelt.health

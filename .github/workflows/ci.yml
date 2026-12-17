@@ -1,0 +1,27 @@
+# Typecheck and tests on every push and pull request: the unit tests (the
+# Oura function's logic, the food tables, the doc checks) and the SQL tests
+# (supabase/tests: every migration, the database functions and RLS, in
+# PGlite), and the guard hook's own test. Specimen's Swift tests run in the stop gate on the Mac, not here.
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+      - run: node .claude/hooks/guard.test.mjs

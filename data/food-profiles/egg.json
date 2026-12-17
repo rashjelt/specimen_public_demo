@@ -1,0 +1,19 @@
+{
+  "fineli": "858",
+  "name": {
+    "fi": "Kananmuna",
+    "en": "Egg"
+  },
+  "search": [
+    "muna",
+    "eggs"
+  ],
+  "estimates": [
+    {
+      "nutrient": "Biotin",
+      "amount": 21.4,
+      "unit": "µg",
+      "study": "Staggs CG, Sealey WM, McCabe BJ, Teague AM, Mock DM (2004). Determination of the biotin content of select foods using accurate and sensitive HPLC/avidin binding. J Food Compos Anal 17:767-776 (PMC1450323), Table 1: Egg, whole, cooked, 214 ng/g (biotin is heat-stable; a cooked whole egg holds about as much water as a raw one)."
+    }
+  ]
+}

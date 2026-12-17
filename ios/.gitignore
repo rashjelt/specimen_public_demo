@@ -1,0 +1,13 @@
+# Secrets and signing team (see Config/Secrets.example.xcconfig)
+Config/Secrets.xcconfig
+
+# Fixtures from real data (docs/ios-native-plan.md → Privacy)
+Fixtures/private/
+
+# Xcode and SwiftPM output
+xcuserdata/
+DerivedData/
+build/
+.build/
+.swiftpm/
+*.xcuserstate

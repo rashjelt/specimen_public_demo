@@ -1,0 +1,28 @@
+# dependencies
+/node_modules
+
+# testing
+/coverage
+
+# Claude Code session worktrees (each a full checkout with its own
+# node_modules and iOS build output)
+/.claude/worktrees/
+# Per-machine Claude Code permissions; the tracked .claude/ files (check.sh,
+# high-risk, hooks, review.md, settings.json) reach every worktree
+/.claude/settings.local.json
+
+# misc
+.DS_Store
+# WebStorm (not used since the web app was removed)
+/.idea/
+*.pem
+
+# debug
+npm-debug.log*
+
+# env files
+.env*
+!.env.example
+
+# typescript
+*.tsbuildinfo

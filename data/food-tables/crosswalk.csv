@@ -1,0 +1,74 @@
+Fineli ID;Fineli name;State;Matvaretabellen ID;Matvaretabellen name;Matvaretabellen not linked;USDA ID;USDA name;USDA not linked
+1;SUGAR;as sold;09.002;Sugar, white, caster sugar, cube sugar;;169655;Sugars, granulated;
+4;HONEY;as sold;09.003;Honey;;169640;Honey;
+20;COCOA POWDER, UNSWEETENED;as sold;09.011;Cocoa powder;differs from Fineli by more than 10 % and 2 g (20 kcal): protein;169593;Cocoa, dry powder, unsweetened;differs from Fineli by more than 10 % and 2 g (20 kcal): kcal, fat, carbs
+26;BAKING YEAST, FRESH;as sold;12.007;Bakers yeast, compressed;differs from Fineli by more than 10 % and 2 g (20 kcal): kcal, carbs, protein;175042;Leavening agents, yeast, baker's, compressed;differs from Fineli by more than 10 % and 2 g (20 kcal): kcal, carbs, protein
+27;FLOUR, CORNSTARCH, CORNFLOUR;as sold;05.015;Corn starch;;169698;Cornstarch;
+28;MUSTARD;as sold;12.008;Mustard;differs from Fineli by more than 10 % and 2 g (20 kcal): kcal, carbs;;;
+30;SALT, IODISED;as sold;12.025;Salt, table, iodized;;173468;Salt, table;
+32;CHOCOLATE, PLAIN, DARK CHOCOLATE;as sold;;;;170271;Chocolate, dark, 45- 59% cacao solids;
+33;CHOCOLATE, MILK CHOCOLATE;as sold;09.017;Chocolate bar, milk;differs from Fineli by more than 10 % and 2 g (20 kcal): protein;;;
+79;SALT, ROCK SALT, WITHOUT IODINE;as sold;12.022;Salt, table;;;;
+100;FLOUR, RYE, WHOLEGRAIN RYE FLOUR;as sold;05.026;Rye flour, wholemeal;;168885;Rye flour, dark;differs from Fineli by more than 10 % and 2 g (20 kcal): carbs, protein
+110;FLOUR, WHEAT FLOUR, SEMI-COARSE;as sold;05.010;Wheat flour, 80 % extraction;;169761;Wheat flour, white, all-purpose, unenriched;
+111;FLOUR, WHOLE WHEAT FLOUR, GRAHAM FLOUR;as sold;05.006;Wheat flour, wholemeal;;168893;Wheat flour, whole-grain (Includes foods for USDA's Food Distribution Program);
+112;SEMOLINA;as sold;05.029;Semolina, wheat meal;;168933;Semolina, unenriched;differs from Fineli by more than 10 % and 2 g (20 kcal): kcal
+116;WHEAT BRAN;as sold;05.548;Wheat bran;differs from Fineli by more than 10 % and 2 g (20 kcal): carbs;169722;Wheat bran, crude;differs from Fineli by more than 10 % and 2 g (20 kcal): kcal, carbs
+150;FLOUR, BARLEY FLOUR;as sold;05.002;Barley flour;;169739;Barley flour or meal;differs from Fineli by more than 10 % and 2 g (20 kcal): protein
+153;OATS, ROLLED, OAT FLAKES;dry;05.003;Rolled oats;;173904;Cereals, oats, regular and quick, not fortified, dry;
+156;RICE, WHITE;dry;05.212;Rice, white, long-grain, uncooked;;;;
+158;RICE, WHOLEGRAIN;dry;05.021;Rice, brown, long-grain, uncooked;;;;
+162;FLOUR, POTATO STARCH, POTATO FLOUR;as sold;05.020;Potato starch;;;;
+170;OAT BRAN;as sold;05.122;Oatbran;differs from Fineli by more than 10 % and 2 g (20 kcal): protein;168872;Oat bran, raw;differs from Fineli by more than 10 % and 2 g (20 kcal): kcal
+205;POTATO, PEELED;raw;06.004;Potatoes, storage, raw;;;;
+324;BROCCOLI;raw;06.748;Broccoli, unspecified, raw;;170379;Broccoli, raw;differs from Fineli by more than 10 % and 2 g (20 kcal): carbs
+335;ONION;raw;06.042;Onion, Norwegian, raw;;170000;Onions, raw;differs from Fineli by more than 10 % and 2 g (20 kcal): carbs
+346;CUCUMBER;raw;06.010;Cucumber, Norwegian, raw;;168409;Cucumber, with peel, raw;
+352;TOMATO;raw;06.754;Tomato, unspecified, raw;;170457;Tomatoes, red, ripe, raw, year round average;
+375;NUT, HAZELNUT;as sold;06.553;Hazelnuts;;170581;Nuts, hazelnuts or filberts;differs from Fineli by more than 10 % and 2 g (20 kcal): carbs
+379;ALMOND;as sold;06.107;Almonds;differs from Fineli by more than 10 % and 2 g (20 kcal): protein;170567;Nuts, almonds;differs from Fineli by more than 10 % and 2 g (20 kcal): carbs, protein
+382;COCONUT FLAKE;dry;06.554;Coconut, desiccated, not sweetened;;170170;Nuts, coconut meat, dried (desiccated), not sweetened;
+385;SESAME SEED, WITH HULL;as sold;05.030;Sesame seeds, with shell;differs from Fineli by more than 10 % and 2 g (20 kcal): protein;170150;Seeds, sesame seeds, whole, dried;differs from Fineli by more than 10 % and 2 g (20 kcal): carbs, protein
+393;GARLIC;raw;06.038;Garlic, raw;;169230;Garlic, raw;differs from Fineli by more than 10 % and 2 g (20 kcal): kcal, carbs
+428;RAISIN;as sold;06.549;Raisins;differs from Fineli by more than 10 % and 2 g (20 kcal): kcal, carbs;168165;Raisins, dark, seedless (Includes foods for USDA's Food Distribution Program);differs from Fineli by more than 10 % and 2 g (20 kcal): carbs
+440;LINGONBERRY, COWBERRY;raw;06.515;Lingonberries, cowberries, raw;;;;
+447;STRAWBERRY;raw;06.504;Strawberries, raw;;167762;Strawberries, raw;
+500;BUTTER;as sold;08.005;Butter;;173410;Butter, salted;
+535;RAPESEED OIL;as sold;08.235;Oil, rapeseed;;172336;Oil, canola;
+536;OLIVE OIL;as sold;08.019;Oil, olive;;171413;Oil, olive, salad or cooking;
+540;SUNFLOWER OIL;as sold;08.106;Oil, sunflower;;;;
+576;BUTTER, UNSALTED;as sold;08.237;Butter, unsalted;;173430;Butter, without salt;
+631;WHIPPING CREAM, 38% FAT;as sold;01.015;Cream, whipping, 37 % fat;;170859;Cream, fluid, heavy whipping;
+641;CHEESE, TURUNMAA/OLTERMANNI, 30% FAT;as sold;01.302;Cheese, gouda;differs from Fineli by more than 10 % and 2 g (20 kcal): protein;;;
+672;MILK POWDER, FAT-FREE MILK;as sold;;;;170877;Milk, dry, nonfat, regular, without added vitamin A and vitamin D;differs from Fineli by more than 10 % and 2 g (20 kcal): protein
+851;EGG YOLK, 34% OF EGG MASS;raw;02.003;Egg yolk, raw;;172184;Egg, yolk, raw, fresh;differs from Fineli by more than 10 % and 2 g (20 kcal): carbs
+852;EGG WHITE, 66% OF EGG MASS;raw;02.002;Egg white, raw;;172183;Egg, white, raw, fresh;
+858;EGG WITHOUT SHELL;raw;02.001;Egg, raw;;171287;Egg, whole, raw, fresh;
+933;VINEGAR;as sold;12.027;Vinegar, 7 %;differs from Fineli by more than 10 % and 2 g (20 kcal): kcal;172237;Vinegar, distilled;
+946;GLUCOSE SYRUP, PARTLY REFINED, STARCHY;as sold;09.174;Glucose syrup;;;;
+1370;RICE, BOILED WITHOUT SALT;cooked;;;;;;
+5006;TARTAR SAUCE;as sold;;;;171826;Sauce, tartar, ready-to-serve;differs from Fineli by more than 10 % and 2 g (20 kcal): kcal, fat, carbs
+11005;4-GRAIN FLAKES;as sold;05.034;Breakfast cereal, wheat, barley, rye, oat, no sugar, 4-korn;;;;
+11014;PALM OIL;as sold;08.236;Oil, palm;;171015;Oil, palm;
+11177;PEPPER, BLACK PEPPER;as sold;12.111;Pepper, black;;170931;Spices, pepper, black;differs from Fineli by more than 10 % and 2 g (20 kcal): kcal
+11212;SUNFLOWER SEED;as sold;05.126;Sunflower seeds;;170562;Seeds, sunflower seed kernels, dried;differs from Fineli by more than 10 % and 2 g (20 kcal): carbs, protein
+11695;RAPESEED OIL, COLD PRESSED;as sold;08.113;Oil, rapeseed, cold pressed, Odelia;;;;
+11739;VEGETABLE FAT SPREAD 35%, BECEL PRO-ACTIV;as sold;08.118;Margarine, soft, spread with sterols, 35 % fat, Vita Pro aktiv;;;;
+29155;COCOA BUTTER;as sold;08.263;Cocoa butter;;171421;Oil, cocoa butter;
+30991;LINSEED, WHOLE;as sold;05.012;Linseeds, flax seeds, crushed;differs from Fineli by more than 10 % and 2 g (20 kcal): protein;169414;Seeds, flaxseed;differs from Fineli by more than 10 % and 2 g (20 kcal): protein
+31246;SOYA DRINK, VITAMINS;as sold;;;;;;
+31609;CAKE, CARROT CAKE, BAKERY;as sold;05.321;Cake, carrot, with icing, industrially made;differs from Fineli by more than 10 % and 2 g (20 kcal): kcal, carbs;;;
+31815;RYE BREAD, PUIKULA, FAZER;as sold;;;;;;
+31820;RYE BREAD, RUISPALAT, VAASAN;as sold;;;;;;
+31830;RYE BREAD, SWEET AND SOUR RYE MALT BREAD, SAARISTOLAISPALAT, VAASAN;as sold;;;;;;
+32008;SOYA DRINK, LIGHT, CALCIUM, VITAMINS, ALPRO;as sold;;;;;;
+32274;CAKE, MOCHA CAKE;as sold;;;;;;
+32343;VEGETABLE FAT SPREAD 38%, BECEL LIGHT;as sold;;;;;;
+32509;CHOCOLATE BAR, CARAMEL AND COOKIE, TWIX;as sold;;;;168768;Candies, MARS SNACKFOOD US, TWIX Caramel Cookie Bars;differs from Fineli by more than 10 % and 2 g (20 kcal): protein
+32598;YOGHURT, PLAIN, FAT-FREE;as sold;;;;;;
+33020;SWEET CHILI SAUCE;as sold;10.177;Chili sauce, sweet;differs from Fineli by more than 10 % and 2 g (20 kcal): fat;;;
+33122;SOYA DRINK, PLAIN, CALCIUM, VITAMINS, ALPRO;as sold;13.067;Soy based beverage, with calcium og vitamins (vit B2, vit B12, vit D);;;;
+33420;SALMON FILLET, COLD SMOKED;as sold;04.018;Salmon, smoked;differs from Fineli by more than 10 % and 2 g (20 kcal): kcal, fat;;;
+34140;COCONUT OIL;as sold;08.249;Oil, coconut;;171412;Oil, coconut;
+34234;ONION, RED ONION;raw;;;;;;
+34822;RYE BREAD, REISSUMIES, TOSI TUMMA, OULULAINEN, FAZER;as sold;;;;;;

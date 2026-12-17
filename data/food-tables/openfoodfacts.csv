@@ -1,0 +1,96 @@
+Kind;Open Food Facts ID;Table;ID;Name
+ingredient;en:sugar;fineli;1;SUGAR
+ingredient;en:cane-sugar;fineli;1;SUGAR
+ingredient;en:honey;fineli;4;HONEY
+ingredient;en:glucose-syrup;fineli;946;GLUCOSE SYRUP, PARTLY REFINED, STARCHY
+ingredient;en:cocoa-powder;fineli;20;COCOA POWDER, UNSWEETENED
+ingredient;en:dark-chocolate;fineli;32;CHOCOLATE, PLAIN, DARK CHOCOLATE
+ingredient;en:milk-chocolate;fineli;33;CHOCOLATE, MILK CHOCOLATE
+ingredient;en:cocoa-butter;fineli;29155;COCOA BUTTER
+ingredient;en:yeast;fineli;26;BAKING YEAST, FRESH
+ingredient;en:corn-starch;fineli;27;FLOUR, CORNSTARCH, CORNFLOUR
+ingredient;en:mustard;fineli;28;MUSTARD
+ingredient;en:vinegar;fineli;933;VINEGAR
+ingredient;en:black-pepper;fineli;11177;PEPPER, BLACK PEPPER
+ingredient;en:iodised-salt;fineli;30;SALT, IODISED
+ingredient;en:salt;fineli;79;SALT, ROCK SALT, WITHOUT IODINE
+ingredient;en:rye-flour;fineli;100;FLOUR, RYE, WHOLEGRAIN RYE FLOUR
+ingredient;en:wholemeal-rye-flour;fineli;100;FLOUR, RYE, WHOLEGRAIN RYE FLOUR
+ingredient;en:wheat-flour;fineli;110;FLOUR, WHEAT FLOUR, SEMI-COARSE
+ingredient;en:whole-wheat-flour;fineli;111;FLOUR, WHOLE WHEAT FLOUR, GRAHAM FLOUR
+ingredient;en:semolina;fineli;112;SEMOLINA
+ingredient;en:durum-wheat-semolina;fineli;112;SEMOLINA
+ingredient;en:barley-flour;fineli;150;FLOUR, BARLEY FLOUR
+ingredient;en:wheat-bran;fineli;116;WHEAT BRAN
+ingredient;en:oat-flakes;fineli;153;OATS, ROLLED, OAT FLAKES
+ingredient;en:oat-bran;fineli;170;OAT BRAN
+ingredient;en:potato-starch;fineli;162;FLOUR, POTATO STARCH, POTATO FLOUR
+ingredient;en:rice;fineli;156;RICE, WHITE
+ingredient;en:white-rice;fineli;156;RICE, WHITE
+ingredient;en:long-grain-rice;fineli;156;RICE, WHITE
+ingredient;en:basmati-rice;fineli;156;RICE, WHITE
+ingredient;en:brown-rice;fineli;158;RICE, WHOLEGRAIN
+ingredient;en:whole-grain-rice;fineli;158;RICE, WHOLEGRAIN
+ingredient;en:potato;fineli;205;POTATO, PEELED
+ingredient;en:broccoli;fineli;324;BROCCOLI
+ingredient;en:onion;fineli;335;ONION
+ingredient;en:red-onion;fineli;34234;ONION, RED ONION
+ingredient;en:cucumber;fineli;346;CUCUMBER
+ingredient;en:tomato;fineli;352;TOMATO
+ingredient;en:tomato-puree;fineli;354;TOMATO PUREE
+ingredient;en:garlic;fineli;393;GARLIC
+ingredient;en:fresh-basil;fineli;11134;BASIL, FRESH
+ingredient;en:oregano;fineli;11191;OREGANO, DRIED
+ingredient;en:hazelnut;fineli;375;NUT, HAZELNUT
+ingredient;en:almond;fineli;379;ALMOND
+ingredient;en:desiccated-coconut;fineli;382;COCONUT FLAKE
+ingredient;en:sesame-seeds;fineli;385;SESAME SEED, WITH HULL
+ingredient;en:sesame;fineli;385;SESAME SEED, WITH HULL
+ingredient;en:sunflower-seed;fineli;11212;SUNFLOWER SEED
+ingredient;en:flax-seed;fineli;30991;LINSEED, WHOLE
+ingredient;en:cashew-nuts;fineli;11086;NUT, CASHEW NUT
+ingredient;en:raisin;fineli;428;RAISIN
+ingredient;en:lingonberry;fineli;440;LINGONBERRY, COWBERRY
+ingredient;en:strawberry;fineli;447;STRAWBERRY
+ingredient;en:papaya;fineli;34694;PAPAYA, WITHOUT SKIN
+ingredient;en:pineapple;matvaretabellen;06.517;Pineapple, raw
+ingredient;en:mango;matvaretabellen;06.542;Mango, raw
+ingredient;en:butter;fineli;500;BUTTER
+ingredient;en:rapeseed-oil;fineli;535;RAPESEED OIL
+ingredient;en:colza-oil;fineli;535;RAPESEED OIL
+ingredient;en:olive-oil;fineli;536;OLIVE OIL
+ingredient;en:extra-virgin-olive-oil;fineli;536;OLIVE OIL
+ingredient;en:sunflower-oil;fineli;540;SUNFLOWER OIL
+ingredient;en:palm-oil;fineli;11014;PALM OIL
+ingredient;en:coconut-oil;fineli;34140;COCONUT OIL
+ingredient;en:skimmed-milk-powder;fineli;672;MILK POWDER, FAT-FREE MILK
+ingredient;en:whey-powder;fineli;11092;WHEY POWDER. FOR FOOD INDUSTRY
+ingredient;en:parmigiano-reggiano;matvaretabellen;01.200;Cheese, hard, Parmesan, Parmigiano Reggiano
+ingredient;en:egg-yolk;fineli;851;EGG YOLK, 34% OF EGG MASS
+ingredient;en:egg-white;fineli;852;EGG WHITE, 66% OF EGG MASS
+ingredient;en:egg;fineli;858;EGG WITHOUT SHELL
+ingredient;en:whole-egg;fineli;858;EGG WITHOUT SHELL
+ingredient;en:soya-bean;fineli;391;SOYA BEANS, DRIED
+ingredient;en:water;skip;;
+ingredient;en:flavouring;skip;;
+ingredient;en:natural-flavouring;skip;;
+ingredient;en:vitamins;skip;;
+ingredient;en:minerals;skip;;
+ingredient;en:calcium;skip;;
+ingredient;en:emulsifier;skip;;
+ingredient;en:preservative;skip;;
+ingredient;en:acidity-regulator;skip;;
+ingredient;en:thickener;skip;;
+ingredient;en:stabiliser;skip;;
+ingredient;en:antioxidant;skip;;
+ingredient;en:colour;skip;;
+ingredient;en:sweetener;skip;;
+ingredient;en:raising-agent;skip;;
+ingredient;en:basil-extract;skip;;
+ingredient;en:ferment;ferment;;
+category;en:basmati-rices;fineli;156;RICE, WHITE
+category;en:white-basmati-rices;fineli;156;RICE, WHITE
+category;en:rolled-oats;fineli;153;OATS, ROLLED, OAT FLAKES
+category;en:green-pestos;fineli;3323;PESTO SAUCE, HERB SAUCE
+category;en:lingonberries;fineli;440;LINGONBERRY, COWBERRY
+category;en:broccoli;fineli;324;BROCCOLI

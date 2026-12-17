@@ -1,0 +1,16 @@
+{
+  "fineli": "324",
+  "name": {
+    "fi": "Parsakaali, brokkoli",
+    "en": "Broccoli"
+  },
+  "search": [],
+  "estimates": [
+    {
+      "nutrient": "Biotin",
+      "amount": 0.943,
+      "unit": "µg",
+      "study": "Staggs CG, Sealey WM, McCabe BJ, Teague AM, Mock DM (2004). Determination of the biotin content of select foods using accurate and sensitive HPLC/avidin binding. J Food Compos Anal 17:767-776 (PMC1450323), Table 1: Broccoli, fresh, 9.43 ng/g."
+    }
+  ]
+}

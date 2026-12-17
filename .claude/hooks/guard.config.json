@@ -1,0 +1,40 @@
+{
+  "enabled": {
+    "lineEndings": true,
+    "hardcodedSecrets": true,
+    "placeholders": true,
+    "authSentinel": true,
+    "sqlInjection": true,
+    "noLocalhostFetch": false,
+    "container": false,
+    "bashGuard": true,
+    "fileSize": true,
+    "todoComments": true
+  },
+  "ignore": [
+    ".claude/",
+    "node_modules/",
+    "dist/",
+    "build/",
+    "coverage/",
+    "ios/Packages/HealthModules/Sources/HealthData/Mirror/MirrorSchema.swift",
+    "ios/Packages/HealthModules/Sources/HealthData/Mirror/MirrorRules.swift",
+    "ios/Packages/HealthModules/Tests/HealthDataTests/PhoneWritesGolden.swift"
+  ],
+  "maxLines": 400,
+  "sizeExempt": [
+    "(^|/)Tests/",
+    "(^|/)Fixtures/",
+    "\\.test\\.[a-z]+$",
+    "^scripts/",
+    "^supabase/tests/"
+  ],
+  "containerized": false,
+  "authProtect": [
+    {
+      "file": "\\.sql$",
+      "pattern": "enable row level security",
+      "why": "RLS must stay on"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "specimen",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:rls": "vitest run --config vitest.rls.config.mts",
+    "food:tables": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/food-tables.mts",
+    "links:check": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/links-check.mts",
+    "db:types": "supabase gen types typescript --linked --schema public > supabase/database.types.ts"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.118.0"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.5.10",
+    "@types/node": "^24.19.2",
+    "supabase": "^2.121.0",
+    "typescript": "^5",
+    "vitest": "^5.0.5"
+  }
+}

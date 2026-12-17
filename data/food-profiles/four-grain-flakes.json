@@ -1,0 +1,18 @@
+{
+  "fineli": "11005",
+  "name": {
+    "fi": "Neljän viljan hiutale",
+    "en": "4-grain flakes"
+  },
+  "search": [
+    "hiutaleet",
+    "flakes"
+  ],
+  "prefer": [
+    {
+      "nutrient": "Iodine µg",
+      "table": "matvaretabellen",
+      "because": "Fineli's iodine for these flakes is far above Matvaretabellen's for the same four-grain mix, and docs/nutrition-data.md uses Matvaretabellen's (its first real case)."
+    }
+  ]
+}

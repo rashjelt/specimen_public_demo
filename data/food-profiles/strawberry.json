@@ -1,0 +1,16 @@
+{
+  "fineli": "447",
+  "name": {
+    "fi": "Mansikka",
+    "en": "Strawberry"
+  },
+  "search": [],
+  "estimates": [
+    {
+      "nutrient": "Biotin",
+      "amount": 1.5,
+      "unit": "µg",
+      "study": "Staggs CG, Sealey WM, McCabe BJ, Teague AM, Mock DM (2004). Determination of the biotin content of select foods using accurate and sensitive HPLC/avidin binding. J Food Compos Anal 17:767-776 (PMC1450323), Table 1: Strawberries, fresh, 15.0 ng/g."
+    }
+  ]
+}
